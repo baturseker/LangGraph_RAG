@@ -1,0 +1,6 @@
+langchain-text-splitters
+langchain-community
+langgraph
+beautifulsoup4
+langchain[openai]
+langchain-openai
